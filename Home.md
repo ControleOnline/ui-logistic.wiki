@@ -48,3 +48,12 @@ Home base da wiki tecnica do submodulo `ui-logistic`.
 ## Contexto
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+
+## Documentação técnica
+
+| Categoria | Página |
+| --- | --- |
+| Fluxos de negócio / handoff | [Own Delivery Handoff (ON DELIVERY)](Own-Delivery-Handoff) |
+
+Programa E2E flowchart 1 (hub app): [Flowchart 1 — Venda / produção E2E](https://github.com/ControleOnline/app-community/wiki/Flowchart-1-Venda-Producao-E2E-Smokes)
+
