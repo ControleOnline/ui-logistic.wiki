@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Own Delivery Handoff](Own-Delivery-Handoff)
+* [CT-e — Detalhe e PDF](CT-e-Detalhe-e-PDF)
 * [App-Home](https://github.com/ControleOnline/app-community/wiki)
 * [Flowchart 1 E2E](https://github.com/ControleOnline/app-community/wiki/Flowchart-1-Venda-Producao-E2E-Smokes)
 * [Smoke Test Flows](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows)
