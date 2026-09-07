@@ -56,6 +56,6 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | Fluxos de negócio / handoff | [Own Delivery Handoff (ON DELIVERY)](Own-Delivery-Handoff) |
 | Fiscal / CT-e (backend) | [CT-e — Emissão NFePHP / worker](https://github.com/ControleOnline/api-platform-accounting/wiki/CT-e-Emissao-NFePHP) — UI `/cte` dispara; Closed só após SEFAZ (app-community#689) |
 | Fiscal / CT-e (UI detalhe + PDF) | [CT-e — Detalhe e PDF (DACTE)](CT-e-Detalhe-e-PDF) — aba CTE: ações PDF + detalhe read-only (`/cte/detail`); ui-logistic#34 |
+| Fiscal / NFC-e (UI detalhe + PDF) | [NFC-e — Detalhe e PDF](NFC-e-Detalhe-e-PDF) — lista `/nfce`: ações Detalhe/PDF e estados inválidos; app-community#722 |
 
 Programa E2E flowchart 1 (hub app): [Flowchart 1 — Venda / produção E2E](https://github.com/ControleOnline/app-community/wiki/Flowchart-1-Venda-Producao-E2E-Smokes)
-
